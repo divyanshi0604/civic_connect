@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+<div class="container">
+  <h2>📋 Your Complaints</h2>
+
+  <button onclick="goToComplaint()">+ New Complaint</button>
+
+  <!-- 🔥 ONLY ONE container -->
+  <div id="complaintsList"></div>
+</div>
+<!-- EDIT MODAL -->
+<div id="editModal" class="modal">
+  <div class="modal-content">
+    <h3>Edit Complaint</h3>
+
+    <input type="text" id="editAddress" placeholder="Address">
+    <textarea id="editDescription" placeholder="Description"></textarea>
+    <select id="editCategory">
+      <option>Garbage</option>
+      <option>Road</option>
+      <option>Water</option>
+      <option>Electricity</option>
+    </select>
+
+    <button onclick="submitEdit()">Update</button>
+    <button onclick="closeEdit()">Cancel</button>
+  </div>
+</div>
+
+<script src="../js/dashboard.js"></script>
+
+</body>
+</html>

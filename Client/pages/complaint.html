@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submit Complaint</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <div class="card form-card">
+
+    <h2>📬 Report an Issue</h2>
+
+    <p id="selectedDept"></p>
+
+    <!-- CATEGORY -->
+    <label>Category</label>
+    <select id="category">
+      <option value="Garbage">Garbage</option>
+      <option value="Street light">Street light</option>
+      <option value="Water leakage">Water leakage</option>
+      <option value="Road damage">Road damage</option>
+    </select>
+
+    <!-- ADDRESS -->
+    <label>Full Address</label>
+    <input type="text" id="address" placeholder="Enter location" required />
+
+    <!-- DESCRIPTION -->
+    <label>Description</label>
+    <textarea id="description" placeholder="Describe the issue"></textarea>
+
+    <!-- IMAGE -->
+    <label>Upload Image</label>
+    <input type="file" id="image" />
+
+    <!-- BUTTON -->
+    <button onclick="submitComplaint(event)">🚀 Submit</button>
+    
+
+  </div>
+
+</div>
+
+<script src="../js/complaint.js"></script>
+<div class="timeline">
+  <span class="${c.status === 'Pending' ? 'active' : ''}">🟠 Pending</span>
+  <span class="${c.status === 'In Progress' ? 'active' : ''}">🔵 In Progress</span>
+  <span class="${c.status === 'Resolved' ? 'active' : ''}">🟢 Resolved</span>
+</div>
+
+</body>
+</html>

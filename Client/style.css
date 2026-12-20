@@ -1,0 +1,567 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* CONTAINER */
+.container {
+  padding: 20px;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: var(--primary);
+  color: rgb(35, 1, 122);
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 28px;
+}
+
+.hero button {
+  background: var(--cta);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* CARDS */
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  margin: 10px 0;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+/* BUTTON */
+button {
+  background: orange;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+}
+
+/* INPUTS */
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* STATUS COLORS */
+.status-pending {
+  color: var(--warning);
+}
+
+.status-progress {
+  color: var(--highlight);
+}
+
+.status-done {
+  color: var(--success);
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 22px;
+  }
+}
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #00182e; /* Navy Blue */
+  padding: 15px 25px;
+}
+
+/* LEFT LOGO */
+.navbar .logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* RIGHT LINKS */
+.navbar .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* COMMON LINK STYLE */
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.navbar a:hover {
+  color: #d1d5db; /* light gray */
+}
+
+/* LOGIN BUTTON (outline style) */
+.navbar .login-btn {
+  border: 1px solid white;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+/* SIGNUP BUTTON (green CTA) */
+.navbar .signup-btn {
+  background: #4CAF50;
+  padding: 7px 14px;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+}
+
+.navbar .signup-btn:hover {
+  background: #43a047;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+  }
+}
+/* HERO SPLIT */
+.hero-split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 30px;
+}
+
+.hero-text {
+  width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  color: #374151;
+}
+
+.hero-text button {
+  margin-top: 20px;
+  background: #1a0066;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-image {
+  width: 45%;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* ABOUT SECTION */
+.about {
+  background: #FAFAFA;
+  padding: 50px 30px;
+}
+
+.about h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.about-container {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.about-image {
+  width: 50%;
+}
+
+.about-text {
+  width: 50%;
+  color: #374151;
+}
+
+/* FEATURES GRID */
+.features-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.feature-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-split {
+    flex-direction: column;
+  }
+
+  .hero-text, .hero-image {
+    width: 100%;
+  }
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-text, .about-image {
+    width: 100%;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* HERO PRO SECTION */
+.hero-pro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 50px;
+
+  background: linear-gradient(to right, #f8fafc, #eef2f7);
+}
+
+/* LEFT SIDE */
+.hero-left {
+  width: 50%;
+}
+
+.sub-title {
+  color: #1e3a8a;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.hero-left h1 {
+  font-size: 42px;
+  color: #1e3a8a;
+  line-height: 1.3;
+}
+
+.highlight {
+  font-weight: bold;
+}
+
+.hero-left p {
+  margin-top: 15px;
+  color: #374151;
+  font-size: 16px;
+}
+
+/* BUTTON */
+.hero-left button {
+  margin-top: 25px;
+  background: #ff7300;
+  color: white;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* RIGHT SIDE IMAGE */
+.hero-right {
+  width: 45%;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-right img {
+  width: 100%;
+  max-width: 500px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-pro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-left, .hero-right {
+    width: 100%;
+  }
+
+  .hero-left h1 {
+    font-size: 28px;
+  }
+}
+.form-card {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-card label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 10px;
+  display: block;
+}
+
+.form-card input,
+.form-card textarea,
+.form-card select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form-card button {
+  background: #f97316;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  width: 100%;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.form-card button:hover {
+  background: #ea580c;
+}
+/* 🌍 GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #FFF8F2; /* soft warm white */
+}
+
+
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* 🔲 CONTAINER */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* 📦 CARD */
+.card, .complaint-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* 📝 FORM */
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+
+button:hover {
+  background: #e55a00;
+}
+
+/* 🟢 STATUS COLORS */
+.status {
+  font-weight: bold;
+}
+
+.status.pending {
+  color: orange;
+}
+
+.status.progress {
+  color: #007BFF;
+}
+
+.status.resolved {
+  color: green;
+}
+
+/* 🧾 DASHBOARD CARDS */
+.complaint-card h3 {
+  margin: 0;
+  color: #FF6B00;
+}
+
+.complaint-card img {
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+/* 🔘 ACTION BUTTONS */
+.complaint-card button {
+  width: auto;
+  padding: 8px 12px;
+  margin-right: 10px;
+}
+
+.complaint-card button:first-of-type {
+  background: #FF6B00;
+}
+
+.complaint-card button:last-of-type {
+  background: #00c227;
+}
+.container {
+  max-width: 500px;
+  margin: 60px auto; /* centers horizontally */
+  padding: 20px;
+}
+
+
+/* FIX BUTTONS INSIDE CARD */
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.actions button {
+  width: auto; /* 🔥 VERY IMPORTANT */
+  padding: 8px 12px;
+}
+
+/* CARD LOOK */
+.complaint-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* STATUS COLORS */
+.status.pending {
+  color: orange;
+}
+
+.status.progress {
+  color: blue;
+}
+
+.status.resolved {
+  color: green;
+}
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+}

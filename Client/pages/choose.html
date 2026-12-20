@@ -1,0 +1,40 @@
+<div class="navbar">
+
+  <div class="logo">CivicConnect</div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#">About Us</a>
+    <a href="login.html" class="login-btn">Login</a>
+    <a href="register.html" class="signup-btn">Signup</a>
+  </div>
+
+</div>
+<link rel="stylesheet" href="../style.css">
+<div class="container">
+  <h2>What would you like to do?</h2>
+
+  <div class="options">
+
+    <div class="card" onclick="goTocomplaint()">
+      <h3>📢 Report a Complaint</h3>
+      <p>Raise issues in your locality</p>
+    </div>
+
+    <div class="card" onclick="goToNGO()">
+      <h3>🤝 Join as Volunteer / NGO</h3>
+      <p>Help solve civic problems</p>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function goTocomplaint() {
+  window.location.href = "complaint.html";
+}
+
+function goToNGO() {
+  window.location.href = "ngo-register.html";
+}
+</script>
